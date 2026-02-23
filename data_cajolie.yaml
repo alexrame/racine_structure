@@ -1,0 +1,24 @@
+# data.yaml
+devis_no: "Q-2026-002"
+
+client:
+  name: "CAJOLIE"
+  address: "Paris"
+  email: "jm@acme.com"
+
+items:
+  - desc: "Consulting Services"
+    detail: "Initial setup and infrastructure audit"
+    qty: 1
+    price: 1500.00
+  - desc: "Development Time"
+    detail: "Implementation of requested features"
+    qty: 3
+    price: 250.00
+  - desc: "Stuff"
+    detail: "Implementation of requested features"
+    qty: 1
+    price: 150.00
+
+remise_proportion: 0.1
+tva_proportion: 0.2
