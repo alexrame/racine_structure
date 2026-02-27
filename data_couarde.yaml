@@ -1,0 +1,104 @@
+devis_no: "DEV2026-114"
+
+projet:
+  titre: "CONSTRUCTION D'UNE MAISON NEUVE"
+  type: "MAISON"
+  type_lower: "construction de maison neuve"
+  adresse: "92, Chemin des Brardes"
+  ville: "LA COUARDE-SUR-MER (17121)"
+  ville_sans_cp: "La Couarde-sur-Mer"
+
+objet: "Proposition d'honoraires"
+maitrise_ouvrage: "M. & Mme Guillaume et Agathe GRIMBERT"
+destinataire1: "ROMUALD FONTAINE ARCHITECTURES"
+destinataire2: "Terres Terres Atelier d'architecture"
+redaction: "Julie MATTSSON"
+auteur_initiales: "JMA"
+
+destinataire:
+  nom: "ROMUALD FONTAINE"
+  societe: "ARCHITECTURES"
+  email: "contact@rfarchitectures.com"
+  telephone: "07 44 43 71 33"
+
+scope:
+  - "la conception de la stabilité des ouvrages (efforts verticaux et horizontaux)"
+  - "l'ensemble des principes constructifs de la maison (Murs, Planchers, Charpente de toiture, Fondations),"
+  - "les hypothèses de charges en lien avec le projet architectural,"
+  - "le calcul de la descente de charges du bâtiment,"
+  - "le calcul du prédimensionnement de l'ensemble des ouvrages structurels,"
+  - "les préconisations techniques et l'accompagnement pour la consultation d'un Bureau d'Etudes Géotechnique (pour l'étude du sol et de l'eau dans le sol, et les échanges techniques liés aux fondations)"
+  - "les différentes réunions d'échanges avec les client·e·s et l'architecte pour s'assurer de la cohérence du projet technique et architectural dans la conception d'ensemble et dans les détails constructifs,"
+  - "l'estimation des lots structure (Gros Œuvre et Charpente),"
+  - "les préconisations structurelles et techniques, à destination des entreprises de Charpente et Gros Œuvre,"
+  - "les plans de principe de la structure du bâtiment,"
+  - "l'accompagnement technique du projet architectural sur les détails constructifs."
+
+prestations:
+  - titre: "CONCEPTION STRUCTURELLE ET CONSTRUCTIVE"
+    prix: 9600.00
+    details:
+      - "Conception de la stabilité des ouvrages (efforts verticaux et horizontaux)"
+      - "Principes constructifs de la maison (Murs, Planchers, Charpente de toiture, Fondations),"
+      - "Hypothèses de charges (Neige, Vent, Charges permanentes, Charges d'Exploitation),"
+      - "Calcul de la descente de charges de la Maison,"
+      - "Prédimensionnement de l'ensemble des ouvrages structurels,"
+      - "Cahier des Charges Géotechniques,"
+      - "Minutes structure des principes structurels sur base des plans architecte,"
+      - "Notice technique explicant les choix constructifs à destination de la Maîtrise d'Ouvrage,"
+      - "Estimation des lots structure (Gros Œuvre et Charpente)"
+      - "Préconisations structurelles et techniques générales,"
+      - "Cahier des Clauses Techniques et Particulières (C.C.T.P.), à destination des entreprises consultées, garantie technique d'un engagement des entreprises sur les ouvrages mis en œuvre."
+      - "Plans de principe de la structure du bâtiment (Planchers Hauts),"
+      - "Accompagnement technique du projet architectural sur les détails constructifs."
+
+inclus:
+  - label: "GESTION DE PROJET"
+    value: "inclus"
+  - label: "RÉUNIONS D'ÉCHANGE"
+    value: "inclus"
+  - label: "ASSURANCES - GARANTIE DÉCENNALE"
+    value: "inclus"
+
+tva_proportion: 0.2
+
+conditions_paiement: "Acompte de 30% de la Mission Conception à signature, solde à diffusion du livrable."
+conditions_intervention: "Assurance \"Dommage-Ouvrages\" à souscrire par la clientèle."
+
+elements_connus:
+  - "Dossier Faisabilité Réalisé par ROMUALD FONTAINE ARCHITECTURES et Terres Terres Atelier d'architecture"
+  - "Différents plans et volumes projetés à date"
+  - "Images de référence de la charpente bois de toiture"
+  - "Surélévation de 80 cm du plancher bas contre terre (vide sanitaire) en lien avec les contraintes du PLU"
+  - "Plan de bornage de la parcelle réalisé par le cabinet géomètre SYNERGEO en date du 18/11/2025"
+
+livrables:
+  - "Cahier des Charges Géotechniques avec Descentes de Charges du projet"
+  - "Estimation structure (Charpente et Gros Œuvre)"
+  - "Plans Structure"
+  - "Notice Technique"
+  - "Note d'hypothèses de calcul"
+  - "Contrat des Clauses Techniques Particulières (C.C.T.P.) à destination des entreprises"
+  - "cDPGF (cadre de Décomposition du Prix Global et Forfaitaire), à destination des entreprises."
+
+missions_option_intro: "Pour l'ensemble Mission Conception + Mission Négociation + Mission Chantier retenue au démarrage du projet,\nREMISE COMMERCIALE -10% sur le montant global\nApplication de la remise sur la dernière facture."
+
+missions_option:
+  - titre: "1-NEGOCIATIONS ENTREPRISES : 1 920 € H.T."
+    details:
+      - "Présentation du projet sur le plan de la conception technique auprès des entreprises,"
+      - "Vérification et Analyse des devis des entreprises (Lots Charpente et Gros Œuvre) (ACT),"
+      - "Conseil à la Maîtrise d'Ouvrage sur le choix de l'Entreprise,"
+      - "Négociation avec les entreprises pour s'assurer que le budget client est respecté, avec respect de la qualité du projet."
+  - titre: "2-ACCOMPAGNEMENT CHANTIER : 1% du montant total des travaux H.T."
+    details:
+      - "Vérification des plans d'exécution et notes de calcul des entreprises, (VISA)"
+      - "Visites de chantier pour les sujets structure et construction,"
+      - "Suivi exécution des plans de conception du projet,"
+      - "Disponibilité permettant d'arbitrer rapidement sur des sujets techniques en phase chantier,"
+      - "Garantie qualité sur la bonne exécution de la structure,"
+      - "Garantie décennale sur la solidité des ouvrages, avec une assurance reconnue pour sa fiabilité (AXA)."
+
+planning_text: "La présente proposition d'honoraires prévoit un rendu d'Avant-Projet Sommaire sous 3 semaines,\nà compter de la signature de la présente proposition.\nLes clients et clientes expriment un objectif de rendu d'Avant-Projet Sommaire à fin Mars, avec un dépôt\nde Permis de Construire fin Avril 2026."
+
+total_pages: 7
