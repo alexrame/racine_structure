@@ -1,61 +1,58 @@
 <link rel="stylesheet" href="style.css">
 
 <!-- ==================== PAGE 1: COVER PAGE ==================== -->
-<div class="page cover-page">
+<div class="page">
 
-<div class="cover-top">
-  <div class="cover-left">
-    <div class="logo">RACINES</div>
-    <p class="company-info">
-      RACINE STRUCTURE - SAS<br>
-      BET Structure Éco-conception<br>
-      49, rue de Buzenval<br>
-      75020 PARIS 20<br>
-      <a href="mailto:contact@racine-structure.fr">contact@racine-structure.fr</a><br>
-      <a href="http://racine-structure.fr">racine-structure.fr</a><br>
-      (+33) 06 22 1 22 60 1<br>
-      N°SIRET : 988 714 044 00019<br>
-      N°TVA : FR96988714044
-    </p>
-  </div>
-  <div class="cover-right">
-    <p class="doc-type">PROPOSITION D'HONORAIRES<br>Conception Structure</p>
-  </div>
-</div>
+<table class="cover-top-table">
+  <tr>
+    <td>
+      <p class="logo">RACINES</p>
+      <p class="company-info">
+        RACINE STRUCTURE - SAS<br>
+        BET Structure Éco-conception<br>
+        49, rue de Buzenval<br>
+        75020 PARIS 20<br>
+        contact@racine-structure.fr<br>
+        racine-structure.fr<br>
+        (+33) 06 22 1 22 60 1<br>
+        N°SIRET : 988 714 044 00019<br>
+        N°TVA : FR96988714044
+      </p>
+    </td>
+    <td class="col-right">
+      <p class="doc-type">PROPOSITION D'HONORAIRES<br>Conception Structure</p>
+    </td>
+  </tr>
+</table>
 
-<div class="cover-center">
-  <h1 class="project-title">{{ projet.titre }}</h1>
-  <p class="project-subtitle">CONCEPTION STRUCTURE</p>
-  <hr class="title-rule">
-  <p class="project-address">
-    {{ projet.type }}<br>
-    {{ projet.adresse }}<br>
-    {{ projet.ville }}
-  </p>
-</div>
+<hr class="section-rule">
 
-<div class="cover-bottom">
-  <table class="info-table">
-    <tr><td class="info-label">OBJET</td><td>{{ objet }}</td></tr>
-    <tr><td class="info-label">LIEU</td><td>{{ projet.ville }}</td></tr>
-    <tr><td class="info-label">MAÎTRISE D'OUVRAGE</td><td>{{ maitrise_ouvrage }}</td></tr>
-    <tr><td class="info-label">DESTINATAIRE 1</td><td>{{ destinataire1 }}</td></tr>
-    <tr><td class="info-label">DESTINATAIRE 2</td><td>{{ destinataire2 }}</td></tr>
-    <tr><td class="info-label">DATE</td><td>{{ date_short }}</td></tr>
-    <tr><td class="info-label">RÉDACTION / RELECTURE</td><td>{{ redaction }}</td></tr>
-  </table>
-</div>
+<p class="cover-title">{{ projet.titre }}</p>
+<p class="cover-subtitle">CONCEPTION STRUCTURE</p>
+<hr class="title-rule">
+<p class="cover-address">
+  {{ projet.type }}<br>
+  {{ projet.adresse }}<br>
+  {{ projet.ville }}
+</p>
+
+<hr class="section-rule">
+
+<table class="info-table">
+  <tr><td class="info-label">OBJET</td><td>{{ objet }}</td></tr>
+  <tr><td class="info-label">LIEU</td><td>{{ projet.ville }}</td></tr>
+  <tr><td class="info-label">MAÎTRISE D'OUVRAGE</td><td>{{ maitrise_ouvrage }}</td></tr>
+  <tr><td class="info-label">DESTINATAIRE 1</td><td>{{ destinataire1 }}</td></tr>
+  <tr><td class="info-label">DESTINATAIRE 2</td><td>{{ destinataire2 }}</td></tr>
+  <tr><td class="info-label">DATE</td><td>{{ date_short }}</td></tr>
+  <tr><td class="info-label">RÉDACTION / RELECTURE</td><td>{{ redaction }}</td></tr>
+</table>
 
 </div>
 
 <!-- ==================== PAGE 2: PRÉSENTATION + CONTEXTE ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
+
 
 <h2>PRÉSENTATION</h2>
 
@@ -82,21 +79,11 @@ et {{ destinataire2 }}.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 1/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 3: MATÉRIAUX + PLANNING ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>MATÉRIAUX</h2>
 
@@ -119,43 +106,33 @@ ou en techniques mixtes et complexes.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 2/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 4: DEVIS ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
-<div class="devis-header">
-  <div class="devis-left">
-    <p class="company-info-small">
+<table class="layout-table">
+  <tr>
+    <td>
       RACINE STRUCTURE - SAS<br>
       BET Structure Éco-conception<br>
       49, rue de Buzenval<br>
       75020 PARIS 20<br>
-      <a href="mailto:contact@racine-structure.fr">contact@racine-structure.fr</a><br>
-      <a href="http://racine-structure.fr">racine-structure.fr</a><br>
+      contact@racine-structure.fr<br>
+      racine-structure.fr<br>
       (+33) 06 22 1 22 60 1<br>
       N°SIRET : 988 714 044 00019<br>
       N°TVA : FR96988714044
-    </p>
-  </div>
-  <div class="devis-right">
-    <p>DESTINATAIRE : {{ destinataire.nom }}<br>
-    {{ destinataire.societe }}<br>
-    <a href="mailto:{{ destinataire.email }}">{{ destinataire.email }}</a><br>
-    {{ destinataire.telephone }}</p>
-  </div>
-</div>
+    </td>
+    <td class="col-right">
+      DESTINATAIRE : {{ destinataire.nom }}<br>
+      {{ destinataire.societe }}<br>
+      {{ destinataire.email }}<br>
+      {{ destinataire.telephone }}
+    </td>
+  </tr>
+</table>
 
 <p class="devis-meta">
   DEVIS N° : {{ devis_no }}<br>
@@ -171,12 +148,12 @@ ou en techniques mixtes et complexes.</p>
 </table>
 
 {% for prestation in prestations %}
-<div class="prestation-block">
-  <div class="prestation-header">
-    <strong>{{ prestation.titre }}</strong>
-    <span class="prestation-price">{{ prestation.prix_display }}</span>
-  </div>
-</div>
+<table class="prestation-table">
+  <tr>
+    <td>{{ prestation.titre }}</td>
+    <td class="prix-col">{{ prestation.prix_display }}</td>
+  </tr>
+</table>
 
 {{ prestation.details_md }}
 
@@ -184,38 +161,30 @@ ou en techniques mixtes et complexes.</p>
 
 <hr class="section-rule">
 
+<table class="inclus-table">
 {% for inclus_item in inclus %}
-<div class="inclus-line">
-  <strong>{{ inclus_item.label }}</strong>
-  <span class="inclus-value">{{ inclus_item.value }}</span>
-</div>
+  <tr>
+    <td><strong>{{ inclus_item.label }}</strong></td>
+    <td class="inclus-val">{{ inclus_item.value }}</td>
+  </tr>
 {% endfor %}
+</table>
 
 <hr class="section-rule">
 
-<div class="totals-block">
-  <div class="total-line"><span>SOUS-TOTAL H.T. :</span><span class="total-value">{{ "%.2f"|format(subtotal) }} €</span></div>
-  <div class="total-line"><span>TVA ({{ tva_pct }}%) :</span><span class="total-value">{{ "%.2f"|format(tva) }} €</span></div>
-  <div class="total-line total-final"><span>TOTAL T.T.C. :</span><span class="total-value">{{ "%.2f"|format(grand_total) }} €</span></div>
-</div>
+<table class="totals-table">
+  <tr><td>SOUS-TOTAL H.T. :</td><td class="total-val">{{ "%.2f"|format(subtotal) }} €</td></tr>
+  <tr><td>TVA ({{ tva_pct }}%) :</td><td class="total-val">{{ "%.2f"|format(tva) }} €</td></tr>
+  <tr class="total-final"><td>TOTAL T.T.C. :</td><td class="total-val">{{ "%.2f"|format(grand_total) }} €</td></tr>
+</table>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 3/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 5: CONDITIONS + LIVRABLES + ACCEPTATION ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS DE PAIEMENT</h2>
 
@@ -265,21 +234,11 @@ Signature, précédée de la mention "Lu et approuvé, bon pour accord"</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 4/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <!-- ==================== PAGES 6-8: CONDITIONS GÉNÉRALES DE VENTE ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -339,20 +298,10 @@ RACINE STRUCTURE se réserve le droit de transmettre un devis pour prendre en co
 En cas de défaillance de la Clientèle dans son rôle de conduite de travaux, le bureau d'études RACINE STRUCTURE se réserve le
 droit de surseoir à l'exécution de ses études pour sauvegarder la bonne marche de sa société et la pérennité de celle-ci.</p>
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 5/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -412,20 +361,10 @@ droits et actions.<br>
 Le Contrat pourra prévoir la fourniture par la Clientèle d'une garantie de paiement des Services agréée par un établissement
 bancaire désigné. A défaut de fourniture d'une telle garantie, le Contrat sera résilié de plein droit selon les formalités prévues.</p>
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 6/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>
 
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">{{ projet.adresse }}<br>{{ projet.ville }}</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -470,9 +409,5 @@ code de procédure civile.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE {{ date_short }}<br>PAR : {{ auteur_initiales }}</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 7/{{ total_pages }}</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — {{ projet.ville_sans_cp }}</td></tr></table>
 </div>

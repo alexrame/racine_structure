@@ -1,61 +1,58 @@
 <link rel="stylesheet" href="style.css">
 
 <!-- ==================== PAGE 1: COVER PAGE ==================== -->
-<div class="page cover-page">
+<div class="page">
 
-<div class="cover-top">
-  <div class="cover-left">
-    <div class="logo">RACINES</div>
-    <p class="company-info">
-      RACINE STRUCTURE - SAS<br>
-      BET Structure Éco-conception<br>
-      49, rue de Buzenval<br>
-      75020 PARIS 20<br>
-      <a href="mailto:contact@racine-structure.fr">contact@racine-structure.fr</a><br>
-      <a href="http://racine-structure.fr">racine-structure.fr</a><br>
-      (+33) 06 22 1 22 60 1<br>
-      N°SIRET : 988 714 044 00019<br>
-      N°TVA : FR96988714044
-    </p>
-  </div>
-  <div class="cover-right">
-    <p class="doc-type">PROPOSITION D'HONORAIRES<br>Conception Structure</p>
-  </div>
-</div>
+<table class="cover-top-table">
+  <tr>
+    <td>
+      <p class="logo">RACINES</p>
+      <p class="company-info">
+        RACINE STRUCTURE - SAS<br>
+        BET Structure Éco-conception<br>
+        49, rue de Buzenval<br>
+        75020 PARIS 20<br>
+        contact@racine-structure.fr<br>
+        racine-structure.fr<br>
+        (+33) 06 22 1 22 60 1<br>
+        N°SIRET : 988 714 044 00019<br>
+        N°TVA : FR96988714044
+      </p>
+    </td>
+    <td class="col-right">
+      <p class="doc-type">PROPOSITION D'HONORAIRES<br>Conception Structure</p>
+    </td>
+  </tr>
+</table>
 
-<div class="cover-center">
-  <h1 class="project-title">CONSTRUCTION D'UNE MAISON NEUVE</h1>
-  <p class="project-subtitle">CONCEPTION STRUCTURE</p>
-  <hr class="title-rule">
-  <p class="project-address">
-    MAISON<br>
-    92, Chemin des Brardes<br>
-    LA COUARDE-SUR-MER (17121)
-  </p>
-</div>
+<hr class="section-rule">
 
-<div class="cover-bottom">
-  <table class="info-table">
-    <tr><td class="info-label">OBJET</td><td>Proposition d'honoraires</td></tr>
-    <tr><td class="info-label">LIEU</td><td>LA COUARDE-SUR-MER (17121)</td></tr>
-    <tr><td class="info-label">MAÎTRISE D'OUVRAGE</td><td>M. & Mme Guillaume et Agathe GRIMBERT</td></tr>
-    <tr><td class="info-label">DESTINATAIRE 1</td><td>ROMUALD FONTAINE ARCHITECTURES</td></tr>
-    <tr><td class="info-label">DESTINATAIRE 2</td><td>Terres Terres Atelier d'architecture</td></tr>
-    <tr><td class="info-label">DATE</td><td>27/02/2026</td></tr>
-    <tr><td class="info-label">RÉDACTION / RELECTURE</td><td>Julie MATTSSON</td></tr>
-  </table>
-</div>
+<p class="cover-title">CONSTRUCTION D'UNE MAISON NEUVE</p>
+<p class="cover-subtitle">CONCEPTION STRUCTURE</p>
+<hr class="title-rule">
+<p class="cover-address">
+  MAISON<br>
+  92, Chemin des Brardes<br>
+  LA COUARDE-SUR-MER (17121)
+</p>
+
+<hr class="section-rule">
+
+<table class="info-table">
+  <tr><td class="info-label">OBJET</td><td>Proposition d'honoraires</td></tr>
+  <tr><td class="info-label">LIEU</td><td>LA COUARDE-SUR-MER (17121)</td></tr>
+  <tr><td class="info-label">MAÎTRISE D'OUVRAGE</td><td>M. & Mme Guillaume et Agathe GRIMBERT</td></tr>
+  <tr><td class="info-label">DESTINATAIRE 1</td><td>ROMUALD FONTAINE ARCHITECTURES</td></tr>
+  <tr><td class="info-label">DESTINATAIRE 2</td><td>Terres Terres Atelier d'architecture</td></tr>
+  <tr><td class="info-label">DATE</td><td>27/02/2026</td></tr>
+  <tr><td class="info-label">RÉDACTION / RELECTURE</td><td>Julie MATTSSON</td></tr>
+</table>
 
 </div>
 
 <!-- ==================== PAGE 2: PRÉSENTATION + CONTEXTE ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
+
 
 <h2>PRÉSENTATION</h2>
 
@@ -92,21 +89,11 @@ et Terres Terres Atelier d'architecture.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 1/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 3: MATÉRIAUX + PLANNING ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>MATÉRIAUX</h2>
 
@@ -132,43 +119,33 @@ de Permis de Construire fin Avril 2026.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 2/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 4: DEVIS ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
-<div class="devis-header">
-  <div class="devis-left">
-    <p class="company-info-small">
+<table class="layout-table">
+  <tr>
+    <td>
       RACINE STRUCTURE - SAS<br>
       BET Structure Éco-conception<br>
       49, rue de Buzenval<br>
       75020 PARIS 20<br>
-      <a href="mailto:contact@racine-structure.fr">contact@racine-structure.fr</a><br>
-      <a href="http://racine-structure.fr">racine-structure.fr</a><br>
+      contact@racine-structure.fr<br>
+      racine-structure.fr<br>
       (+33) 06 22 1 22 60 1<br>
       N°SIRET : 988 714 044 00019<br>
       N°TVA : FR96988714044
-    </p>
-  </div>
-  <div class="devis-right">
-    <p>DESTINATAIRE : ROMUALD FONTAINE<br>
-    ARCHITECTURES<br>
-    <a href="mailto:contact@rfarchitectures.com">contact@rfarchitectures.com</a><br>
-    07 44 43 71 33</p>
-  </div>
-</div>
+    </td>
+    <td class="col-right">
+      DESTINATAIRE : ROMUALD FONTAINE<br>
+      ARCHITECTURES<br>
+      contact@rfarchitectures.com<br>
+      07 44 43 71 33
+    </td>
+  </tr>
+</table>
 
 <p class="devis-meta">
   DEVIS N° : DEV2026-114<br>
@@ -184,12 +161,12 @@ de Permis de Construire fin Avril 2026.</p>
 </table>
 
 
-<div class="prestation-block">
-  <div class="prestation-header">
-    <strong>CONCEPTION STRUCTURELLE ET CONSTRUCTIVE</strong>
-    <span class="prestation-price">9 600.00 €</span>
-  </div>
-</div>
+<table class="prestation-table">
+  <tr>
+    <td>CONCEPTION STRUCTURELLE ET CONSTRUCTIVE</td>
+    <td class="prix-col">9 600.00 €</td>
+  </tr>
+</table>
 
 - Conception de la stabilité des ouvrages (efforts verticaux et horizontaux)
 - Principes constructifs de la maison (Murs, Planchers, Charpente de toiture, Fondations),
@@ -209,48 +186,40 @@ de Permis de Construire fin Avril 2026.</p>
 
 <hr class="section-rule">
 
+<table class="inclus-table">
 
-<div class="inclus-line">
-  <strong>GESTION DE PROJET</strong>
-  <span class="inclus-value">inclus</span>
-</div>
+  <tr>
+    <td><strong>GESTION DE PROJET</strong></td>
+    <td class="inclus-val">inclus</td>
+  </tr>
 
-<div class="inclus-line">
-  <strong>RÉUNIONS D'ÉCHANGE</strong>
-  <span class="inclus-value">inclus</span>
-</div>
+  <tr>
+    <td><strong>RÉUNIONS D'ÉCHANGE</strong></td>
+    <td class="inclus-val">inclus</td>
+  </tr>
 
-<div class="inclus-line">
-  <strong>ASSURANCES - GARANTIE DÉCENNALE</strong>
-  <span class="inclus-value">inclus</span>
-</div>
+  <tr>
+    <td><strong>ASSURANCES - GARANTIE DÉCENNALE</strong></td>
+    <td class="inclus-val">inclus</td>
+  </tr>
 
-
-<hr class="section-rule">
-
-<div class="totals-block">
-  <div class="total-line"><span>SOUS-TOTAL H.T. :</span><span class="total-value">9600.00 €</span></div>
-  <div class="total-line"><span>TVA (20%) :</span><span class="total-value">1920.00 €</span></div>
-  <div class="total-line total-final"><span>TOTAL T.T.C. :</span><span class="total-value">11520.00 €</span></div>
-</div>
+</table>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 3/7</span>
-</p>
+<table class="totals-table">
+  <tr><td>SOUS-TOTAL H.T. :</td><td class="total-val">9600.00 €</td></tr>
+  <tr><td>TVA (20%) :</td><td class="total-val">1920.00 €</td></tr>
+  <tr class="total-final"><td>TOTAL T.T.C. :</td><td class="total-val">11520.00 €</td></tr>
+</table>
+
+<hr class="section-rule">
+
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <!-- ==================== PAGE 5: CONDITIONS + LIVRABLES + ACCEPTATION ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS DE PAIEMENT</h2>
 
@@ -325,21 +294,11 @@ Signature, précédée de la mention "Lu et approuvé, bon pour accord"</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 4/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <!-- ==================== PAGES 6-8: CONDITIONS GÉNÉRALES DE VENTE ==================== -->
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -399,20 +358,10 @@ RACINE STRUCTURE se réserve le droit de transmettre un devis pour prendre en co
 En cas de défaillance de la Clientèle dans son rôle de conduite de travaux, le bureau d'études RACINE STRUCTURE se réserve le
 droit de surseoir à l'exécution de ses études pour sauvegarder la bonne marche de sa société et la pérennité de celle-ci.</p>
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 5/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -472,20 +421,10 @@ droits et actions.<br>
 Le Contrat pourra prévoir la fourniture par la Clientèle d'une garantie de paiement des Services agréée par un établissement
 bancaire désigné. A défaut de fourniture d'une telle garantie, le Contrat sera résilié de plein droit selon les formalités prévues.</p>
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 6/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
 
 <div class="page">
-<div class="page-header">
-  <div class="logo-small">RACINES</div>
-  <div class="header-center">92, Chemin des Brardes<br>LA COUARDE-SUR-MER (17121)</div>
-  <div class="header-right">PROPOSITION D'HONORAIRES<br>MISSION STRUCTURE</div>
-</div>
-<hr class="section-rule">
 
 <h2>CONDITIONS GÉNÉRALES DE VENTE</h2>
 
@@ -530,9 +469,5 @@ code de procédure civile.</p>
 
 <hr class="section-rule">
 
-<p class="footer-bar">
-  <span>PARIS XX,<br>LE 27/02/2026<br>PAR : JMA</span>
-  <span class="footer-center">RACINE STRUCTURE SAS<br>988 714 044 00019 RCS PARIS</span>
-  <span class="footer-right">PAGE : 7/7</span>
-</p>
+<table class="mini-header"><tr><td>RACINE STRUCTURE</td><td class="mini-right">Proposition d'honoraires — La Couarde-sur-Mer</td></tr></table>
 </div>
